@@ -1,2 +1,2 @@
 # afritrust-docs
-Documentation pf afritrust core vision and strife
+-Documentation of afritrust core vision and strife.
